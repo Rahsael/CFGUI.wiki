@@ -1,6 +1,6 @@
 # The Official Carrion Fields Client
 
-This is a fully featured modification for Mudlet, specially tailored for the text-based multiplayer game Carrion Fields. Download Mudlet at [www.mudlet.org](www.mudlet.org) and visit Carrion Fields at [www.carrionfields.net](www.carrionfields.net) and connect to carrionfields.net:4449
+This is a fully featured modification for Mudlet that is specially tailored to the text-based multiplayer game **Carrion Fields**. Download Mudlet at [www.mudlet.org](www.mudlet.org) and visit Carrion Fields at [www.carrionfields.net](www.carrionfields.net) and connect to carrionfields.net:4449
 
 The Carrion Fields skin comes included by default with Mudlet versions 4.8 and higher. Simply select "Carrion Fields" from the default MUDs list.
 
