@@ -1,6 +1,6 @@
 # The Official Carrion Fields Client
 
-This is a full-featured Mudlet package that is specially tailored to the multiplayer game **[Carrion Fields](www.carrionfields.net)**. 
+This is a full-featured, easy-to-install Mudlet package specially tailored to the multiplayer game **[Carrion Fields](www.carrionfields.net)**.
 
 ![Screenshot](https://cdn.discordapp.com/attachments/523568680140013598/705441091205202011/unknown.png)
 
