@@ -14,7 +14,7 @@
 | @ | Variable |
 | ; or / | Split |
        
-Aliases are like shortcuts that allow you to enter a complex command by just typing a few letters. You can make your own using the alias command, and you can even throw in variables you create using the var command.
+Aliases are like shortcuts that allow you to enter a complex command by just typing a few letters. You can make your own using the alias command, and you can even throw in **variables** you create using the **var** command.
 
 ## Examples:
 **alias heal co 'heal'**
