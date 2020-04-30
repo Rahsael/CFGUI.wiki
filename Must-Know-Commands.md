@@ -1,4 +1,4 @@
-# Useful Utility Commands
+# Must-Know Utility Commands
   
 Here is a list of commands that will help you to get the most out of this skin and client:
 
